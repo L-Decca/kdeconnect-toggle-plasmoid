@@ -1,5 +1,7 @@
 # KDE Connect Toggle Plasmoid (Plasma 6)
 
+[![KDE Store](https://img.shields.io/badge/KDE%20Store-Plasma%206%20Applet-1D99F3?style=for-the-badge&logo=kde&logoColor=white)](https://www.opendesktop.org/p/2385859/)
+
 Prevents `kdeconnectd` from auto-starting on login via XDG autostart and D-Bus activation, and adds a custom KDE Plasma 6 System Tray widget to start, monitor, and terminate KDE Connect on demand.
 
 ## Why This Exists
