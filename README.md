@@ -12,8 +12,8 @@ By default on KDE Plasma, KDE Connect runs continuously in the background—even
 * **One-Command Setup:** Includes an idempotent Bash script for fast deployment across Arch Linux / KDE Plasma 6 machines.
 
 ## Screenshots
-<img width="468" height="527" alt="On_leftclick" src="https://github.com/user-attachments/assets/6908177f-f0b7-4b03-81a1-1ba5176691c5" />
-<img width="468" height="527" alt="Off_leftclick" src="https://github.com/user-attachments/assets/a0a1be0a-e76c-4b1f-9238-2386eb8d4f73" />
+
+<img width="468" height="527" alt="Off_leftclick" src="https://github.com/user-attachments/assets/a0a1be0a-e76c-4b1f-9238-2386eb8d4f73" /><img width="468" height="527" alt="On_leftclick" src="https://github.com/user-attachments/assets/6908177f-f0b7-4b03-81a1-1ba5176691c5" />
 
 ## Installation (Arch Linux / KDE Plasma 6)
 
