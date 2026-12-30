@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Local User"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Start or stop the KDE Connect daemon with visual status",
+        "Icon": "kdeconnect",
+        "Id": "org.local.kdeconnect.toggle",
+        "Name": "KDE Connect Toggle",
+        "Version": "1.1"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-NotificationArea": "true",
+    "X-Plasma-NotificationAreaCategory": "SystemServices"
+}
