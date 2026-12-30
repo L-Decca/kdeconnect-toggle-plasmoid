@@ -40,3 +40,6 @@ systemctl --user restart plasma-plasmashell
 
 ## Disclaimer
 Built for personal use on Arch Linux / KDE Plasma 6 and shared "as-is" under the GNU General Public License v3.0. Feel free to fork or adapt for your own setup.
+
+## Other Distributions & Issues
+This was built and tested on Arch Linux (KDE Plasma 6), though the XDG autostart and D-Bus overrides follow standard Linux desktop specifications and should work across most Plasma 6 distributions. If you run into quirks on another distro or want help adapting the setup script, feel free to open an issue—I'm happy to take a look on a best-effort basis when time permits.
